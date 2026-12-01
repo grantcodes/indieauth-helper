@@ -56,8 +56,8 @@
     "rel-parser": "^3.0.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.3",
-    "@types/node": "^24.10.7",
+    "@biomejs/biome": "^2.6.9",
+    "@types/node": "^24.19.4",
     "tsup": "^9.0.0",
     "typescript": "^5.9.3"
   },
