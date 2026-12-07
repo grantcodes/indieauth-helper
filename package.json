@@ -56,10 +56,10 @@
     "rel-parser": "^3.0.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
+    "@biomejs/biome": "^2.6.10",
     "@types/node": "^26.6.11",
     "tsup": "^9.0.0",
     "typescript": "^6.0.3"
   },
-  "packageManager": "pnpm@12.25.1"
+  "packageManager": "pnpm@12.26.0"
 }
