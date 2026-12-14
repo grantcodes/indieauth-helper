@@ -163,9 +163,7 @@ export interface AuthorizationResponse {
 }
 
 export type AuthorizationResponseInput =
-	| URLSearchParams
-	| string
-	| Record<string, string | null | undefined>;
+	URLSearchParams | string | Record<string, string | null | undefined>;
 
 const DEFAULT_OPTIONS: IndieAuthOptions = {
 	me: "",
